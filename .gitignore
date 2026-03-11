@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+venv/
+env/
+
+# Test outputs
+screenshots/
+report.html
+report_positive.html
+report_negative.html
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
